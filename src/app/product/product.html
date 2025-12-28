@@ -1,0 +1,20 @@
+<!-- Loading indicator -->
+<p *ngIf="isLoading" class="text-center mt-4">Loading products...</p>
+
+<!-- Product grid -->
+<div class="row row-cols-1 row-cols-md-3 g-4" *ngIf="!isLoading">
+  <div class="col" *ngFor="let item of products; trackBy: trackById">
+    <div class="card h-100 product-card">
+      <img [src]="item.image" class="card-img-top product-img" alt="product">
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">{{ item.title }}</h5>
+        <p class="card-text text-muted">{{ item.category }}</p>
+        <p class="price">₹ {{ item.price }}</p>
+        <button class="btn btn-primary mb-2" 
+                [routerLink]="['/singleview-list', item.id]">
+          🛒 GO TO
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

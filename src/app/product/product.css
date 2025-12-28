@@ -1,0 +1,42 @@
+/* Card Styling */
+.product-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Styling */
+.product-img {
+  height: 220px;
+  object-fit: contain;
+  padding: 15px;
+  background: #f8f9fa;
+}
+
+/* Price */
+.price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* Cart Button */
+.btn-cart {
+  background-color: #0d6efd;
+  color: #fff;
+  border-radius: 25px;
+  padding: 10px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  border: none;
+}
+
+.btn-cart:hover {
+  background-color: #084298;
+  transform: scale(1.03);
+}
